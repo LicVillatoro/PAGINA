@@ -1,0 +1,91 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+header {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+header p {
+    margin: 5px 0 0;
+    font-size: 16px;
+}
+.presentacion, .servicios, .galeria, .comentarios, .contacto {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.presentacion img {
+    width: 150px;
+    float: left;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+.servicios ul {
+    list-style: none;
+    padding: 0;
+}
+.servicios li {
+    background: #eee;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+.servicios li:hover {
+    transform: translateX(5px);
+}
+.galeria .imagenes {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.galeria img {
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+.galeria img:hover {
+    transform: scale(1.05);
+}
+.comentarios {
+    text-align: center;
+}
+.comentarios h2 {
+    margin-bottom: 20px;
+}
+.comentarios .comentario {
+    background: #ffffff;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.comentarios .comentario:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+footer {
+    text-align: center;
+    background: #1a1a1a;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
